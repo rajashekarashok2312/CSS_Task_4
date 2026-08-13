@@ -1,0 +1,26 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.imagecontainer{
+    width:50%;
+    margin: 10vh 25vw;
+     padding-top: 10vh;
+    padding-bottom: 10vh;
+}
+
+img{
+    width:100%;
+    display:block;
+   
+}
+button{
+    color:white;
+    width:100%;
+    padding:20px;
+background: linear-gradient(to right, #ffbf00, #42d43b); 
+font-size: 25px;
+font-family: Arial, sans-serif;
+font-weight: 500;   
+}
